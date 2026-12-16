@@ -109,11 +109,6 @@ print(targets.shape)  # (16, 8)
 
 Each offset is relative to the joint positions at observation time. `absolute_joint_targets` adds the same observed positions to every row and closes the gripper when the predicted fraction exceeds 0.5. The RoboLab client executes the 16 targets at 15 Hz before requesting another prediction.
 
-## License
-
-The original TG-WGI-RSI code is released under the [MIT License](LICENSE). The [NVIDIA action expert](tg_wgi_rsi/action_model.py) is licensed under the [Apache License 2.0](LICENSE-APACHE).
-
 ## Acknowledgements
 
 We thank the [NVIDIA RoboLab](https://github.com/NVlabs/RoboLab) team for the evaluation benchmark and the [Qwen](https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct) team for the bundled processor and tokenizer.
-# TG-WGI-RSI
