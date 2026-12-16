@@ -1,0 +1,6 @@
+# Install torch==2.6.0 and torchvision==0.21.0 from the CUDA 12.4 index first.
+transformers==4.57.0
+numpy==1.26.4
+pillow==12.3.0
+msgpack==1.2.3
+websockets==16.1.1
