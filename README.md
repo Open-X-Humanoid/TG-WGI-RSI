@@ -116,3 +116,4 @@ The original TG-WGI-RSI code is released under the [MIT License](LICENSE). The [
 ## Acknowledgements
 
 We thank the [NVIDIA RoboLab](https://github.com/NVlabs/RoboLab) team for the evaluation benchmark and the [Qwen](https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct) team for the bundled processor and tokenizer.
+# TG-WGI-RSI
